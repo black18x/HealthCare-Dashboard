@@ -82,7 +82,7 @@ const SmallScreenHeader = () => {
                 </div>
 
                 <div>
-                  <h3 className="font-bold">Nafis Rayan</h3>
+                  <h3 className="font-bold">Blake Whirlow</h3>
                   <p>Health Dashboard Developer</p>
                 </div>
               </div>

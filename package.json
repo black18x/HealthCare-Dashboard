@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "description": "A modern React-based health dashboard for managing patient data and visualizing health metrics",
-  "author": "Nafis Rayan",
+  "author": "Blake Whirlow",
   "type": "module",
   "scripts": {
     "dev": "vite",
